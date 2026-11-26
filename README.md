@@ -11,18 +11,18 @@ A consolidated monorepo housing native Android mobile applications built with **
 
 ## 📱 Consolidated Applications Overview
 
-| Project | Category / Focus | Key Android Components & APIs | Showcase |
+| Project | Description & Core Features | Key Android Components & APIs | Showcase |
 | :--- | :--- | :--- | :--- |
-| **[BookList](projects/BookList)** | Catalog & Reader UI | `RecyclerView`, dynamic `GridLayoutManager` (3-column) vs `LinearLayoutManager` toggling, `Intent` data propagation, custom `ItemAdapter` | <img src="projects/BookList/assets/image_1.png" width="90" alt="BookList Linear"/> <img src="projects/BookList/assets/image_2.png" width="90" alt="BookList Grid"/> |
-| **[CurrencyExchange](projects/CurrencyExchange)** | Financial Utility | `TextWatcher` reactive input tracking, live bidirectional conversion engine, country flag asset mapping | <img src="projects/CurrencyExchange/assets/image_1.png" width="90" alt="CurrencyExchange Blank"/> <img src="projects/CurrencyExchange/assets/image_2.png" width="90" alt="CurrencyExchange Active"/> |
-| **[FaleHafez](projects/FaleHafez)** | Cultural & Divination | Hafez Divan poem randomization, `ScrollingMovementMethod`, custom application theme & launcher icons, modal About dialog | <img src="projects/FaleHafez/assets/image_1.png" width="90" alt="FaleHafez Home"/> <img src="projects/FaleHafez/assets/image_2.png" width="90" alt="FaleHafez Poem"/> |
+| **[BookList](projects/BookList)** | **Book Catalog & Reader UI:** Designed a book catalog app featuring scrollable lists in both linear and grid layouts. Integrated detailed book profiles with cover images, author information, and metadata, enabling seamless navigation between views. | `RecyclerView`, dynamic `GridLayoutManager` (3-column) vs `LinearLayoutManager` toggling, `Intent` data propagation, custom `ItemAdapter` | <img src="projects/BookList/assets/image_1.png" width="90" alt="BookList Linear"/> <img src="projects/BookList/assets/image_2.png" width="90" alt="BookList Grid"/> |
+| **[CurrencyExchange](projects/CurrencyExchange)** | **Dynamic Multi-Currency Converter:** Developed a dynamic currency conversion app supporting multiple currencies with real-time calculations. Implemented interactive input fields and country flags for an intuitive user experience. | `TextWatcher` reactive input tracking, live bidirectional conversion engine, country flag asset mapping | <img src="projects/CurrencyExchange/assets/image_1.png" width="90" alt="CurrencyExchange Blank"/> <img src="projects/CurrencyExchange/assets/image_2.png" width="90" alt="CurrencyExchange Active"/> |
+| **[FaleHafez](projects/FaleHafez)** | **Fortune-Telling & Poetry App:** Created a fortune-telling app leveraging Hafez’s poetry, featuring random poem generation, a themed UI, and an "About" section for app details. | Hafez Divan poem randomization, `ScrollingMovementMethod`, custom application theme & launcher icons, modal About dialog | <img src="projects/FaleHafez/assets/image_1.png" width="90" alt="FaleHafez Home"/> <img src="projects/FaleHafez/assets/image_2.png" width="90" alt="FaleHafez Poem"/> |
 
 ---
 
 ## 📖 Deep Dives
 
 ### 1. [BookList](projects/BookList)
-A reader catalog interface engineered to demonstrate scalable list handling and dynamic UI transformations.
+Designed a book catalog app featuring scrollable lists in both linear and grid layouts. Integrated detailed book profiles with cover images, author information, and metadata, enabling seamless navigation between views.
 - **Dynamic Layout Switching:** Seamless runtime toggle between single-column `LinearLayoutManager` (for detailed linear browsing) and a 3-column `GridLayoutManager` (for high-density visual scanning).
 - **Multi-Activity Navigation:** Inter-activity navigation using explicit Android `Intent`s, bundling book metadata (`NameStringResourceId`, `WriterStringResourceId`, `yearStringResourceId`, `editionStringResourceId`, `summeryStringResourceId`, `imageResourceId`).
 - **Dynamic View Inflation:** Programmatic traversal and population of nested `LinearLayout` view hierarchies in `BookDetailsActivity`.
@@ -38,7 +38,7 @@ A reader catalog interface engineered to demonstrate scalable list handling and 
 ---
 
 ### 2. [CurrencyExchange](projects/CurrencyExchange)
-A real-time financial converter designed for fast multi-currency calculation without redundant button presses.
+Developed a dynamic currency conversion app supporting multiple currencies with real-time calculations. Implemented interactive input fields and country flags for an intuitive user experience.
 - **Live Reactive Calculation:** Listens to user keystrokes dynamically via input listeners, recalculating cross-rates instantly across 6 supported currencies:
   - Iranian Rial (IRR)
   - US Dollar (USD)
@@ -57,7 +57,7 @@ A real-time financial converter designed for fast multi-currency calculation wit
 ---
 
 ### 3. [FaleHafez](projects/FaleHafez)
-A traditional Iranian fortune-telling (Fal) application inspired by the classical poetry of Hafez Shirazi.
+Created a fortune-telling app leveraging Hafez’s poetry, featuring random poem generation, a themed UI, and an "About" section for app details.
 - **Poetry Randomization Engine:** Algorithmic selection and display of ghazals from the Divan of Hafez upon user interaction.
 - **Persian Typography & Scroll Physics:** Integration of `ScrollingMovementMethod` with scrollable text views to handle long poetic stanzas gracefully.
 - **Custom App Branding:** Custom application theme, color palette, launcher icons, and an informative metadata modal ("About" dialog).
